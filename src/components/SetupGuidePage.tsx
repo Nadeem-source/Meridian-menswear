@@ -199,7 +199,7 @@ export function SetupGuidePage() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 divide-y sm:divide-y-0 sm:gap-px bg-slate-200">
           {SHEET_SCHEMA.map((sheet, idx) => (
             <div key={sheet.name} className="bg-white p-4">
-              <div className="text-xs font-mono text-slate-400">0{idx + 1 < 10 ? idx + 1 : idx + 1}</div>
+              <div className="text-xs font-mono text-slate-400">{String(idx + 1).padStart(2, '0')}</div>
               <div className="text-sm font-bold text-[#090d16] mt-0.5">{sheet.name}</div>
               <div className="text-xs text-slate-600 mt-1 leading-relaxed">{sheet.purpose}</div>
             </div>
